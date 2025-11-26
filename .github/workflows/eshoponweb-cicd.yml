@@ -8,7 +8,7 @@ env:
   RESOURCE-GROUP: rg-eshoponweb
   LOCATION: southcentralus
   TEMPLATE-FILE: infra/webapp.bicep
-  SUBSCRIPTION-ID: 0849b7f8-45eb-425b-a8ee-b657bf9a4c71
+  SUBSCRIPTION-ID: 0dbc81bd-f02a-4cf7-94d6-6259819cb018
   WEBAPP-NAME: eshoponweb-webapp57047611
 
 jobs:
